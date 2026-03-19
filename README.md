@@ -79,3 +79,4 @@ Todos estão na pasta [`/certificados`](./certificados/).
 | [UTF.c 2025](./certificados/Certificado_UTFc_2025.pdf) | Menção honrosa na competição de programação |
 | [Latinoware 2025](./certificados/Certificado_Latinoware_2025.pdf) | Participação no congresso — 28h |
 | [ExpoUT 2025](./certificados/Certificado_ExpoUT_2025.pdf) | Apresentação do curso na feira de profissões |
+# portfolio
